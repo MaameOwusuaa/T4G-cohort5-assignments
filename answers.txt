@@ -1,0 +1,56 @@
+(1) When you type in a website like google.com and you press enter, the Domain name system(DNS) translates the name of the website to an IP address. 
+After getting the address , the request is sent to the Google's web server. the server processes the request then sends back the webpage files which is displayed on your browser screen
+
+(2) A client is a device or application that can be used to send a request and recieve a response eg.a laptop
+ while a server recieves requests and sends back a response.eg.Google's web server.
+
+(3) Domain Name System(DNS) translates websites name into IP addresses that computers understand. 
+we need it because we can't easily memorize lengthy IP addresses.
+
+(4) A firewall protects a network by blocking malicious and unauthorized entry into it.
+A load balancer distributes requests among servers to prevent a server from crashing.
+A firewall focus on security while a load balancer focuses on performance.
+
+(5) A web server hosts static files like  HTML, CSS, Java script and images, while the application server hosts backend code and dynamic files that make the site interactive.
+Backend developers work more with the application server because it hosts the backend code and handles interaction with the database.
+
+(6) The client never directtly interacts with the database to prevent security breaches.
+Hvaing a web application between them prevents unauthorized access to client information.
+
+(7) A University department page is most likely a static website because there is no chnge in information for any visitor.
+The MTM Momo account page is a dynamic website because it requires a login to be able to acces ypur account balance.
+
+(8) Frontend development focuse on the the client side of things, that is they deal with what a user sees and interactes with.
+Backend development focuses more on the server side of websites. the create the invisible structure that help the website function properly
+The backend side will handle chevking of password against the database because the backend developers deal withe the application server and the database.
+
+PART 2
+
+Client --> DNS --> Firewall ---> Load Balancer --> Web Server --> Application Server --> Database --> Application Server --> Web Server -->Client
+client: users browser
+DNS: translates website name into an IP address
+Firewall: blooks malicious traffic
+Load Balancer: distributes requests among the servers
+web Server: hosts the static files like  HTML and recieves the request
+Application Server: processes business logic and communicate with database
+Database: Stores and retrieves data
+Application Server: Returns processed data
+Web Server: sends response to server
+client: recieves the response.
+
+PART 3
+
+(9)Backend developers need to know how to use the command line to create projects, manage files, install packages,
+run applications, use Git, connect to servers, and automate tasks more efficiently than using graphical interfaces
+because most servers do not have a visual point and click interface.
+
+(10) An absolute path starts from the root directory and gives the complete path of a file. eg. /Users/maame/Documents/t4g_backend/child1.txt
+A relative path starts from. your current directory. eg. t4g_backend/child1.txt
+
+(11) CLI works well on remote servers without a graphical interface, executes tasks instantly and write scripts to automate repetitive actions.
+
+(12) the ~ symbol reperesents the users home directory
+The $ symbol reperesnts a regular user.
+
+
+
